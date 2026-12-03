@@ -1,0 +1,6 @@
+{
+  "name": "CekHalal",
+  "description": "Pemindai barcode dan komposisi bahan makanan & minuman halal berbasis AI dan Open Food Facts.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

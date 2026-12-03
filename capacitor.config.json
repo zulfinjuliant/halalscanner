@@ -1,0 +1,14 @@
+{
+  "appId": "com.halalscanner.app",
+  "appName": "Halal Scanner",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#059669",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "BarcodeScanner": {
+      "showTorchButton": true
+    }
+  }
+}

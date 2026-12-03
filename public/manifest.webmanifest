@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Halal Scanner",
+  "short_name": "HalalScanner",
+  "description": "Aplikasi pemindai barcode dan komposisi bahan makanan & minuman halal yang cepat dan ringan untuk Android.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#059669",
+  "background_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
